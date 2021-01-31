@@ -18,12 +18,12 @@ Forkfull, a OpenTable clone is a reservation application for fine-dining restaur
     experience.
   * Logged in users can save restaurants in their profile
   
-3. Ratings/reviews
+3. Ratings/reviews(1 day)
   * Users can rate/review restaurants
   * Ratings are shown out of 5 stars 
   * Reviews can be read on the page of each restaurant 
 
-4. Saved restaurants
+4. Saved restaurants(1 day)
   * Logged in users can bookmark restaurants to their profile for 
     future reference
   * Saved restaurants can be reviewed

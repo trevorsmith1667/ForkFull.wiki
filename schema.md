@@ -10,11 +10,11 @@ Users
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, unique, indexed |
 
-index on email, unique: true
-index on session_token, unique: true
--has_many reservations
--has_many saved_restaurants
--has_many reviews
+* index on email, unique: true
+* index on session_token, unique: true
+* has_many reservations
+* has_many saved_restaurants
+* has_many reviews
 
 Reservations
 
@@ -27,8 +27,8 @@ Reservations
 | date          | date      | not null                       |
 | time          | integer   | not null                       |
 
-index on user_id references users
-index on restaurant_id references restaurants
+* index on user_id references users
+* index on restaurant_id references restaurants
 
 
 Restaurants
@@ -45,12 +45,12 @@ Restaurants
 | city         | string    | not null, indexed              |
 | phone-number | integer   | not null                       |
 
-index on reviewer_id references reviewers
-index on name, unique: true
-index on city
--has_many reviews
--has_many saved_by
--has_many reservations
+* index on reviewer_id references reviewers
+* index on name, unique: true
+* index on city
+* has_many reviews
+* has_many saved_by
+* has_many reservations
 
 
 Reviews
@@ -63,8 +63,8 @@ Reviews
 | rating        | integer?  | not null              |
 | review        | text      | not null              |
 
-user_id references users
-restaurant_id references restaurants
+* user_id references users
+* restaurant_id references restaurants
 
 Saved Restaurants
 
@@ -74,8 +74,8 @@ Saved Restaurants
 | restaurant_id | integer   | not null, foreign key, indexed |
 | user_id       | integer   | not null, foreign key, indexed |
  
-index on restaurant_id referencing restaurants
-index on user_id referencing users
+* index on restaurant_id referencing restaurants
+* index on user_id referencing users
 
 
 

@@ -1,9 +1,8 @@
 DATABASE SCHEMA
 
+Users
 
-**`Users**
-
-|** column name **    | **data type** | **details **                  |
+| column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | email           | string    | not null, unique, indexed |
@@ -17,8 +16,7 @@ index on session_token, unique: true
 -has_many saved_restaurants
 -has_many reviews
 
-
-`Reservations
+Reservations
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
@@ -33,7 +31,7 @@ index on user_id references users
 index on restaurant_id references restaurants
 
 
-`Restaurants
+Restaurants
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -55,7 +53,7 @@ index on city
 -has_many reservations
 
 
-`Reviews
+Reviews
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
@@ -68,7 +66,7 @@ index on city
 user_id references users
 restaurant_id references restaurants
 
-`Saved Restaurants
+Saved Restaurants
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|

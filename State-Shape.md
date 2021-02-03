@@ -119,7 +119,7 @@
         Kava"
       }
     },
-    saved_restaurants: {
+    savedRestaurants: {
       1: {
         id: 1, 
         restaurantId: 11, 

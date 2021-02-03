@@ -119,8 +119,9 @@
         patchouli. Other than that this place rocks! the vegan grilled cheese is 
         incredible. Just please for the love of all things holy DONT order the 
         Kava"
-      },
+      }
     },
+
     saved_restaurants: {
       1: {
         id: 1, 
@@ -138,19 +139,21 @@
         id: 14, 
         restaurantId: 1, 
         userId: 5
-      },
+      }
     },
   },
 
   session: {
-		currentUser: 16
+		currentUserId: 16
 	},
-	ui: {
-		modalOpen: true
-	},
-	errors: {
-		signup: ["Password must be at least 6 characters],
-		sessionErrors: ["Invalid username or password],
-		
+
+  ui: {
+    modalOpen: true
   },
+
+  errors: {
+    signup: ["Password must be at least 6 characters],
+    sessionErrors: ["Invalid username or password]
+		
+  }
 }

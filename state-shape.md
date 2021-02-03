@@ -1,5 +1,5 @@
 {
-  entities: {
+    entities: {
     users: {
       28: {
         id: 28, 
@@ -140,20 +140,18 @@
         restaurantId: 1, 
         userId: 5
       }
-    },
-  },
-
-  session: {
+      },
+      },
+    session: {
 		currentUserId: 16
 	},
 
-  ui: {
-    modalOpen: true
-  },
+    ui: {
+      modalOpen: true
+    },
 
-  errors: {
-    signup: ["Password must be at least 6 characters],
-    sessionErrors: ["Invalid username or password]
-		
-  }
+    errors: {
+      signup: ["Password must be at least 6 characters],
+      sessionErrors: ["Invalid username or password]	
+    }
 }

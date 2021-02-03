@@ -1,22 +1,22 @@
 {
-    entities: {
+  entities: {
     users: {
       28: {
         id: 28, 
         username: "bobbobbington",
-        email: "bobbingtonbob@gmail.com"
+        email: "bobbingtonbob@gmail.com",
       },
 
       5: {
         id: 5, 
         username: "bayeaterallday",
-        email: "bayeatereats@gmail.com"
+        email: "bayeatereats@gmail.com",
      },
 
       16: {
         id: 16, 
         username: "noodlenood",
-        email: "noodleboy84@gmail.com"
+        email: "noodleboy84@gmail.com",
       }
     },
   
@@ -27,7 +27,7 @@
         restaurantId: 1, 
         partySize: 2, 
         date: Sat, 15 May 2021,
-        time: 18: 00: 00 UTC +00: 00
+        time: 18: 00: 00 UTC +00: 00,
       },
 
       2: {
@@ -36,7 +36,7 @@
         restaurantId: 24, 
         partySize: 5, 
         date: Sun, 16 May 2021,
-        time: 20: 00: 00 UTC +00: 00
+        time: 20: 00: 00 UTC +00: 00,
       },
 
       14: {
@@ -100,7 +100,6 @@
         review: "Ow. Just Ow. will definitely be back to try the 'Death by 
         Dumpling Fire'"
       },
-
       4: {
         id: 4,
         userId: 5, 
@@ -109,7 +108,6 @@
         review: "I sat through a 58 minute wait just to get a bowl of ice 
         cubes???? Is this whole place a joke?"
       },
-
       8: {
         id: 8,
         userId: 28, 
@@ -121,37 +119,28 @@
         Kava"
       }
     },
-
     saved_restaurants: {
       1: {
         id: 1, 
         restaurantId: 11, 
         userId: 28
       },
-
       4: {
         id: 4, 
         restaurantId: 24, 
         userId: 5
       },
-
       14: {
         id: 14, 
         restaurantId: 1, 
         userId: 5
       }
-      },
-      },
-    session: {
-		currentUserId: 16
-	},
-
-    ui: {
-      modalOpen: true
+     },
     },
-
+    ui: {modalOpen: true},
     errors: {
       signup: ["Password must be at least 6 characters],
-      sessionErrors: ["Invalid username or password]	
-    }
+      login: ["Invalid username or password]	
+    },
+    session: {currentUserId: 16}
 }

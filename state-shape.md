@@ -1,5 +1,5 @@
 {entities:{
-  users:{
+  users: {
     28: {
       id: 28, 
       username: "bobbobbington"
@@ -19,7 +19,7 @@
     }
   }
   
-  reservations:{
+  reservations: {
     1: {
       id: 1,
       user_id: 16, 
@@ -48,7 +48,7 @@
     }
   }
   
-  restaurants
+  restaurants: {
     1: {
       id: 1,
       reviewer_id: 16, 
@@ -88,6 +88,7 @@
       city: "San Francisco"
       phone_number: 415-686-7717
     }
+  }
 
   reviews
     1: {
@@ -117,5 +118,8 @@
       patchouli. Other than that this place rocks! the vegan grilled cheese is 
       incredible. Just please for the love of all things holy DONT order the Kava"
     }
+  }
+
+  
 
 }

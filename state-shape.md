@@ -1,5 +1,5 @@
-{
-  entities: {
+    {
+    entities: {
     users: {
       28: {
         id: 28, 
@@ -143,4 +143,4 @@
       login: ["Invalid username or password]	
     },
     session: {currentUserId: 16}
-}
+    }

@@ -6,5 +6,5 @@ Welcome to the ForkFull wiki!
 
 + [Schema](schema)
 
-+[State Shape](state-shape)
++ [State Shape](state-shape)
 

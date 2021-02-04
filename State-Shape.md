@@ -71,7 +71,7 @@
         about: "Here at igloo we take pride in serving you with our own homemade 
         ice. Rediscover your love for ice at Igloo. Complete our North Pole 
         challenge and leave with a free tray!",
-        cuisine: "Arctic Nouveau, 
+        cuisine: "Arctic Nouveau", 
         hours: "24/7",
         city: "San Francisco",
         phoneNumber: 415-555-4158

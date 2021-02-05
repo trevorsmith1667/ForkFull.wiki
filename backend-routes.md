@@ -1,4 +1,4 @@
-```.js
+
 users
 * GET /api/users/:id - returns user
 * POST /api/users -sign up 

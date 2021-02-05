@@ -1,3 +1,4 @@
+```.js
 DATABASE SCHEMA
 
 Users

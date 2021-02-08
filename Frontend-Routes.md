@@ -12,12 +12,6 @@
 + `/restaurant/:id`
   + `reviewForm 
   + `restaurantShow
-+ `search`
-    + `searchIndex`
-    + `reviewIndexItem`
-+ `/reservation/create/new`
-  + `reservationForm`
-  + `reservation edit`
-+ `/restaurants/:id/reviews`
-  + `reviewForm`
-  + `reviewIndex`
++ `users/profile`
+  + `userShow
+  + `userIndex`

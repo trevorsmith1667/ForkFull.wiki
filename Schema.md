@@ -1,5 +1,5 @@
 
-DATABASE SCHEMA
+###DATABASE SCHEMA
 
 ## `Users`
 

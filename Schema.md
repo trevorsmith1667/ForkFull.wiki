@@ -1,4 +1,4 @@
-```.js
+
 DATABASE SCHEMA
 
 ## `Users`

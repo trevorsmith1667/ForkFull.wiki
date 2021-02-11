@@ -1,5 +1,5 @@
 
-###DATABASE SCHEMA
+### DATABASE SCHEMA
 
 ## `Users`
 
@@ -17,7 +17,7 @@
 * has_many saved_restaurants
 * has_many reviews
 
-##Reservations
+## Reservations
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
@@ -31,7 +31,7 @@
 + index on `restaurant_id` references `restaurants`
 
 
-##Restaurants
+## Restaurants
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -51,7 +51,7 @@
 * has_many reservations
 
 
-##Reviews
+## Reviews
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|

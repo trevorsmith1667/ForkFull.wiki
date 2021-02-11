@@ -10,8 +10,8 @@
   + `restaurantIndex`
   + `restaurantIndexItem`
 + `/restaurant/:id`
-  + `reviewForm 
-  + `restaurantShow
+  + `reviewForm` 
+  + `restaurantShow`
 + `users/profile`
-  + `userShow
+  + `userShow`
   + `userIndex`

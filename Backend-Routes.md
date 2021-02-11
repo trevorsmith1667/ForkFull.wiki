@@ -10,8 +10,6 @@
 ### Restaurants
 * GET /api/restaurants -returns filtered search results
 * GET /api/restaurants/:id -returns a specific restaurant and relevant info
-* POST /api/restaurants - creates a new restaurant listing
-* DELETE /api/restaurants - removes restaurant listing
 
 ### Reservations
 * GET /api/reservations/:id -shows pending reservation

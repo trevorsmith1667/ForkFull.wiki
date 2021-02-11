@@ -1,6 +1,6 @@
 ## Frontend Routes
 + `/`
-  main page
+  `main page`
   + `Splash`
 + `/login`
   + `SessionForm`

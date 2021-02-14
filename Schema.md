@@ -42,7 +42,8 @@
 | `cuisine`      | string    |                        |
 | `hours`       | integer?  |                        |
 | `city`         | string    | not null, indexed              |
-| `phone-number` | string      | not null                       |
+| `phone-number` | string      | not null   
+  `rating`          integer          not null
 
 + index on `name, unique: true`
 + index on `city`
